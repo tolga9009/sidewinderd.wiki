@@ -35,8 +35,10 @@ Please note, that your file could also be named e.g. `sidewinderd-0.4.0`. Make a
 
 5. Enable and start Sidewinder daemon:
 
+    ```
     systemctl enable sidewinderd.service
     systemctl start sidewinderd.service
+    ```
 
 Configure `/etc/sidewinderd.conf` according to your needs. Please change the
 user, as the default user is root.
