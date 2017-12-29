@@ -30,7 +30,7 @@ Please note, that your file could also be named e.g. `sidewinderd-0.4.0`. Make a
 
     ```
     make
-    make install
+    sudo make install
     ```
 
 5. Enable and start Sidewinder daemon:
