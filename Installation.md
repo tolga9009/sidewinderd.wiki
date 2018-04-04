@@ -26,6 +26,13 @@ Please note, that your file could also be named e.g. `sidewinderd-0.4.0`. Make a
     cmake ..
     ```
 
+    You may see an error message about `No CMAKE_CXX_COMPILER could be found.`
+  
+    In that case, you need to install build-essential: 
+    ```
+    sudo apt-get install -y build-essential
+    ```
+
 4. Compile and install:
 
     ```
